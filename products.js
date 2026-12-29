@@ -47,7 +47,7 @@ window.MOODPICK_PRODUCTS = [
     id: "loosefit-crop-fur-jacket-002",
     categories: ["outer", "pick"],
     badge: "오늘의 픽",
-    title: "루즈핏 3온스 누빔 크롭 퍼 자켓",
+    title: "타글 여성 겨울 루즈핏 오버핏 3온스 누빔 크롭 퍼 자켓",
     subtitle: "오버핏·크롭 기장으로 비율 살리는 핏 · 3온스 누빔 사양",
     originalPrice: 148000,
     priceNote: "정가 148,000원 · 할인가 링크 확인",
@@ -62,22 +62,22 @@ window.MOODPICK_PRODUCTS = [
     note: "가격과 옵션은 버튼을 누르면 네이버 상품 페이지에서 바로 확인할 수 있어요."
   },
   {
-    id: "indigo-nagoya-bus-001",
+    id: "modetour-danang-banahills-001",
     categories: ["travel", "pick"],
     badge: "오늘의 픽",
-    title: "인디고트래블 · 나고야 시라카와고 히다 다카야마 일일 버스 투어 [DSLR 사진촬영 서비스]",
-    price: 59000,
-    originalPrice: 108000,
-    discountRate: 45,
-    rating: 4.98,
-    reviewCount: 1409,
-    image: "images/nagoya-shirakawago.jpg",
-    imageAlt: "눈 덮인 시라카와고 전통 가옥 마을 풍경",
+    title: "모두투어 · [여행핫딜][출발확정][4성→5성호텔 무료UP] 다낭/바나힐/호이안 3박5일",
+    subtitle: "트리니티항공 · 인천 19:00 출발 (2027.01.26) · 골든브릿지·바나힐·호이안 야경투어",
+    price: 610130,
+    originalPrice: 629000,
+    discountRate: 3,
+    reviewNote: "출발확정 · 예약 성사율 89%",
+    image: "images/danang-banahills.jpg",
+    imageAlt: "베트남 다낭 바나힐 산맥과 골든브릿지 풍경",
     thumb: "winter-village",
     link: "https://naver.me/FhuWJOAz",
-    tags: ["나고야", "시라카와고", "히다 다카야마", "일일 버스 투어", "DSLR 사진촬영", "일본 여행"],
+    tags: ["다낭", "바나힐", "호이안", "3박5일", "골든브릿지", "바나힐테마파크", "케이블카", "투본강투어", "모두투어"],
     disclosure: "이 포스팅은 네이버 여행 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
-    note: "상품 정보·후기는 버튼을 누르면 네이버 상품 페이지에서 바로 확인할 수 있어요."
+    note: "1인 기준 · 가이드/기사 경비 별도(성인 $40·소아 $30) · 최종 금액은 버튼에서 확인해 주세요."
   }
 
   /* ▼ 새 상품은 이 위치(배열 맨 위)에 붙여넣고 값만 바꾸면 돼요.

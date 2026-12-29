@@ -97,7 +97,7 @@
           <path d="M12.8 12.8 L17.2 17.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
         </svg>
         <label class="sr-only" for="search-input">상품명·태그 검색</label>
-        <input id="search-input" type="search" placeholder="상품명 · 태그 검색 (예: 나고야, 가방)" title="검색어를 입력하면 전체 카테고리에서 찾아요" autocomplete="off">
+        <input id="search-input" type="search" placeholder="상품명 · 태그 검색 (예: 다낭, 퍼 자켓)" title="검색어를 입력하면 전체 카테고리에서 찾아요" autocomplete="off">
       </div>
     </div>
   </div>
@@ -408,6 +408,9 @@
             STAR_SVG + ' ' + esc(Number(p.rating).toFixed(2)) +
             (ratingTail ? ' <span class="dot">·</span> ' + ratingTail : "") +
           '</span>';
+        } else if (p.reviewNote) {
+          /* 평점 없이 리뷰 요약(reviewNote)만 있는 상품 → 별표 없이 문구만 표시 */
+          ratingHTML = '<span class="card-rating card-rating-note">' + esc(p.reviewNote) + '</span>';
         }
 
         var hasPrice = p.price != null && p.price !== "" && !isNaN(Number(p.price));

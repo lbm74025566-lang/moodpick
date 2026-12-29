@@ -437,6 +437,7 @@ button, input { font: inherit; }
 }
 .card-rating svg { width: 13px; height: 13px; color: var(--gold); }
 .card-rating .dot { color: var(--faint); }
+.card-rating-note { color: var(--brown); }
 
 .card-title {
   margin: 0;
