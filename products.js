@@ -23,7 +23,11 @@
      rating        : 평점 (숫자 / 없으면 표시 안 함)
      reviewCount   : 리뷰 수 (숫자 / 없으면 표시 안 함)
      reviewNote    : 평점 옆에 보여 줄 리뷰 요약 문구 (선택, 예: "최근 6개월 5.0 · 리뷰 19건")
-     thumb         : 썸네일 일러스트 종류
+     image         : (선택) 상품 대표 사진 경로 — 예: "images/fur-jacket-outer.jpg"
+                     넣으면 이 사진이 썸네일에 먼저 보이고, 아래 thumb 은 사진이 없을 때만 쓰여요.
+     imageAlt      : (선택) 대표 사진 설명 문구 (화면에는 안 보이고 검색·스크린리더용)
+     priceNote     : (선택) 판매가를 확인하지 못했을 때 가격 칸에 대신 보여 줄 문구
+     thumb         : 썸네일 일러스트 종류 (사진이 없을 때 표시)
                        "winter-village" | "coat" | "bag" | "candle"
      link          : 브랜드커넥트에서 받은 naver.me 주소 그대로
      tags          : 검색에 쓰일 태그 (배열)
@@ -45,8 +49,12 @@ window.MOODPICK_PRODUCTS = [
     badge: "오늘의 픽",
     title: "루즈핏 3온스 누빔 크롭 퍼 자켓",
     subtitle: "오버핏·크롭 기장으로 비율 살리는 핏 · 3온스 누빔 사양",
+    originalPrice: 148000,
+    priceNote: "정가 148,000원 · 할인가 링크 확인",
     rating: 4.95,
     reviewNote: "최근 6개월 5.0 · 리뷰 19건",
+    image: "images/fur-jacket-outer.jpg",
+    imageAlt: "옷걸이에 걸린 갈색 누빔 크롭 퍼 자켓 — 밝은 벽과 나무 벤치",
     thumb: "coat",
     link: "https://naver.me/x0OgHVQN",
     tags: ["퍼 자켓", "크롭 자켓", "누빔 자켓", "루즈핏", "오버핏", "3온스 누빔", "데일리룩", "아우터"],
@@ -63,6 +71,8 @@ window.MOODPICK_PRODUCTS = [
     discountRate: 45,
     rating: 4.98,
     reviewCount: 1409,
+    image: "images/nagoya-shirakawago.jpg",
+    imageAlt: "눈 덮인 시라카와고 전통 가옥 마을 풍경",
     thumb: "winter-village",
     link: "https://naver.me/FhuWJOAz",
     tags: ["나고야", "시라카와고", "히다 다카야마", "일일 버스 투어", "DSLR 사진촬영", "일본 여행"],

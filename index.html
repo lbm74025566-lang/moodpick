@@ -147,6 +147,7 @@
       <p class="footer-disclosure">이 페이지는 네이버 쇼핑·여행 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.</p>
 
       <p class="footer-legal">※ 본 페이지는 브랜드커넥트 추천 링크를 통해 외부 네이버 상품 페이지로 이동하며, 결제·배송·환불은 해당 판매처에서 진행됩니다.</p>
+      <p class="footer-image-note">※ 상품 대표 이미지는 저작권 보호를 위해 자체 제작한 참고 이미지입니다.</p>
       <p class="footer-copy">© 2026 오늘의 쇼핑 mood.pick</p>
     </div>
   </footer>
@@ -377,6 +378,15 @@
         return fn(nextUid());
       }
 
+      /* 상품에 image(대표 사진 경로)가 있으면 사진을, 없으면 위 SVG 일러스트를 보여 줍니다. */
+      function mediaHTML(p) {
+        if (p && p.image) {
+          var alt = p.imageAlt || (p.title + " 대표 이미지");
+          return '<img class="card-thumb" src="' + esc(p.image) + '" alt="' + esc(alt) + '" loading="lazy" decoding="async" width="1152" height="864">';
+        }
+        return thumbHTML(p ? p.thumb : null);
+      }
+
       var STAR_SVG = '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.8-4.1 4 1 5.7L10 14.6l-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/></svg>';
 
       /* ---------- 카드 만들기 ---------- */
@@ -406,7 +416,7 @@
           ? '<span class="price-was">' + esc(won(p.originalPrice)) + '</span>' : "";
         var priceHTML = hasPrice
           ? discountHTML + '<span class="price-now">' + esc(won(p.price)) + '</span>' + wasHTML
-          : '<span class="price-tbd">가격·옵션 링크에서 확인</span>';
+          : '<span class="price-tbd">' + esc(p.priceNote || "가격·옵션 링크에서 확인") + '</span>';
         var subtitleHTML = p.subtitle ? '<p class="card-sub">' + esc(p.subtitle) + '</p>' : "";
         var tagsHTML = (p.tags || []).map(function (t) {
           return '<span class="tag">#' + esc(t) + '</span>';
@@ -416,7 +426,7 @@
 
         return '<article class="card" data-product-id="' + esc(p.id) + '" data-category="' + esc(catsAttr) + '">' +
             '<div class="card-media">' +
-              thumbHTML(p.thumb) +
+              mediaHTML(p) +
               '<span class="card-badge' + (isPick ? ' is-pick' : '') + '">' + esc(badge) + '</span>' +
             '</div>' +
             '<div class="card-body">' +
