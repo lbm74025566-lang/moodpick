@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오늘의 쇼핑 mood.pick · 매일 고르는 감성 데일리룩</title>
+  <meta name="description" content="오늘의 쇼핑 mood.pick — 매일 고르는 감성 데일리룩 · 코디 픽. 아우터부터 소품까지 취향 저격 아이템만 모아요.">
+  <meta name="theme-color" content="#FAF7F2">
+  <!-- 공유 미리보기 (og) 태그 -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="오늘의 쇼핑 mood.pick">
+  <meta property="og:description" content="매일 고르는 감성 데일리룩 · 코디 픽 ❤️ 아우터부터 소품까지 취향 저격 아이템만 모아요.">
+  <meta property="og:locale" content="ko_KR">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23EFE9DF'/%3E%3Ctext x='50' y='68' text-anchor='middle' font-size='48' font-family='Georgia,serif' font-style='italic' fill='%238B6F56'%3Em%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       헤더 — 옷걸이 + M 심볼 / 브랜드명 / 소개 한 줄
+       ============================================================ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#all" aria-label="오늘의 쇼핑 mood.pick 홈으로 (전체 상품 보기)">
+        <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="24" fill="#EFE9DF"/>
+          <circle cx="24" cy="24" r="23" fill="none" stroke="#8B6F56" stroke-opacity="0.25" stroke-width="1"/>
+          <circle cx="24" cy="12.5" r="3.4" fill="none" stroke="#8B6F56" stroke-width="2"/>
+          <path d="M24 15.9 V20" stroke="#8B6F56" stroke-width="2" stroke-linecap="round"/>
+          <path d="M24 20 L10.5 30.5 Q9.5 31.5 11 31.5 H37 Q38.5 31.5 37.5 30.5 Z" fill="#FAF5EC" stroke="#8B6F56" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M18.5 29.5 L21.2 24 L24 27.4 L26.8 24 L29.5 29.5" fill="none" stroke="#2B2623" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">오늘의 쇼핑 <em>mood.pick</em></span>
+          <span class="brand-sub">매일 고르는 감성 데일리룩 · 코디 픽 ❤️</span>
+        </span>
+      </a>
+      <nav class="header-links" aria-label="채널 바로가기">
+        <a href="https://blog.naver.com/shs02524" target="_blank" rel="noopener">네이버 블로그 ↗</a>
+        <a href="https://www.instagram.com/mood.pick_daily/" target="_blank" rel="noopener">인스타그램 ↗</a>
+        <a href="mailto:shs02524@naver.com">문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       히어로 — 소개 문구 + 상단 대가성 안내 자리
+       ============================================================ -->
+  <section class="hero" aria-label="브랜드 소개">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker">TODAY'S SHOPPING · MOOD.PICK</p>
+        <h1>매일 고르는 감성 데일리룩,<br><em>오늘의 코디 픽</em> <span class="heart" aria-hidden="true">❤️</span></h1>
+        <p class="hero-lead">아우터부터 소품까지 취향 저격 아이템만 모아요.</p>
+        <p class="hero-sub">상품 정보·후기는 각 아이템 버튼에서 바로 확인하세요.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-medallion">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <circle cx="24" cy="12.5" r="3.4" fill="none" stroke="#8B6F56" stroke-width="1.8"/>
+            <path d="M24 15.9 V20" stroke="#8B6F56" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M24 20 L10.5 30.5 Q9.5 31.5 11 31.5 H37 Q38.5 31.5 37.5 30.5 Z" fill="#FAF5EC" stroke="#8B6F56" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M18.5 29.5 L21.2 24 L24 27.4 L26.8 24 L29.5 29.5" fill="none" stroke="#2B2623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="hero-chip hero-chip-a">오늘의 픽</span>
+        <span class="hero-chip hero-chip-b">여행 · 투어 특가</span>
+      </div>
+    </div>
+
+    <!-- ▼ 대가성 안내 문구 (상단) -->
+    <aside class="disclosure-banner" aria-label="대가성 문구 안내">
+      <span class="disclosure-tag">대가성 안내</span>
+      <p>이 페이지는 네이버 쇼핑·여행 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.</p>
+    </aside>
+  </section>
+
+  <!-- ============================================================
+       카테고리 필터 탭 + 검색
+       탭을 누르면 바로 목록이 걸러지고 주소 뒤에 #카테고리 가 붙어요.
+       (예: index.html#travel → 여행 · 투어 특가만 보기)
+       ============================================================ -->
+  <div class="filter-wrap">
+    <div class="filter-inner">
+      <div class="tabs" role="tablist" aria-label="상품 카테고리">
+        <button class="tab is-active" type="button" role="tab" id="tab-all" data-category="all" aria-selected="true" aria-controls="product-grid">전체</button>
+        <button class="tab" type="button" role="tab" id="tab-pick" data-category="pick" aria-selected="false" aria-controls="product-grid" tabindex="-1">오늘의 픽</button>
+        <button class="tab" type="button" role="tab" id="tab-outer" data-category="outer" aria-selected="false" aria-controls="product-grid" tabindex="-1">데일리룩 · 아우터</button>
+        <button class="tab" type="button" role="tab" id="tab-acc" data-category="acc" aria-selected="false" aria-controls="product-grid" tabindex="-1">가방 · 신발 · 소품</button>
+        <button class="tab" type="button" role="tab" id="tab-beauty" data-category="beauty" aria-selected="false" aria-controls="product-grid" tabindex="-1">뷰티 · 홈 · 리빙</button>
+        <button class="tab" type="button" role="tab" id="tab-travel" data-category="travel" aria-selected="false" aria-controls="product-grid" tabindex="-1">여행 · 투어 특가</button>
+      </div>
+      <div class="search" role="search">
+        <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M12.8 12.8 L17.2 17.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <label class="sr-only" for="search-input">상품명·태그 검색</label>
+        <input id="search-input" type="search" placeholder="상품명 · 태그 검색 (예: 나고야, 가방)" title="검색어를 입력하면 전체 카테고리에서 찾아요" autocomplete="off">
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       상품 목록
+       카드는 products.js 데이터를 읽어서 자동으로 만들어집니다.
+       ============================================================ -->
+  <main class="catalog" id="catalog">
+    <div class="catalog-head">
+      <h2 class="list-title" id="list-title">전체 아이템</h2>
+      <span class="list-count" id="list-count" aria-live="polite"></span>
+    </div>
+    <div class="grid" id="product-grid" role="tabpanel" aria-labelledby="tab-all"></div>
+  </main>
+
+  <!-- ============================================================
+       푸터 — 확인된 채널 링크 · 이메일 · 대가성 안내 · 고지
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="24" fill="#EFE9DF"/>
+            <circle cx="24" cy="12.5" r="3.4" fill="none" stroke="#8B6F56" stroke-width="2"/>
+            <path d="M24 15.9 V20" stroke="#8B6F56" stroke-width="2" stroke-linecap="round"/>
+            <path d="M24 20 L10.5 30.5 Q9.5 31.5 11 31.5 H37 Q38.5 31.5 37.5 30.5 Z" fill="#FAF5EC" stroke="#8B6F56" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M18.5 29.5 L21.2 24 L24 27.4 L26.8 24 L29.5 29.5" fill="none" stroke="#2B2623" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <strong>오늘의 쇼핑 <em>mood.pick</em></strong>
+            <span>매일 고르는 감성 데일리룩 · 코디 픽 ❤️</span>
+          </div>
+        </div>
+        <a class="footer-mail" href="mailto:shs02524@naver.com">문의 · 제휴 &nbsp;shs02524@naver.com</a>
+      </div>
+
+      <nav class="footer-channels" aria-label="채널 목록">
+        <a href="https://blog.naver.com/shs02524" target="_blank" rel="noopener">네이버 블로그 ↗</a>
+        <a href="https://www.instagram.com/mood.pick_daily/" target="_blank" rel="noopener">인스타그램 @mood.pick_daily ↗</a>
+        <span class="channel-badge" title="네이버 클립 · 아이디 today_moodpick (주소 확인 후 링크로 바꿔 주세요)">네이버 클립 · today_moodpick</span>
+        <span class="channel-badge" title="페이스북 페이지 · 오늘의 쇼핑 (주소 확인 후 링크로 바꿔 주세요)">페이스북 · 오늘의 쇼핑</span>
+      </nav>
+
+      <!-- ▼ 대가성 안내 문구 (푸터) -->
+      <p class="footer-disclosure">이 페이지는 네이버 쇼핑·여행 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.</p>
+
+      <p class="footer-legal">※ 본 페이지는 브랜드커넥트 추천 링크를 통해 외부 네이버 상품 페이지로 이동하며, 결제·배송·환불은 해당 판매처에서 진행됩니다.</p>
+      <p class="footer-copy">© 2026 오늘의 쇼핑 mood.pick</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       GA4 (Google Analytics 4) — 나중에 측정 ID를 받으면 아래 주석을 풀고
+       G-XXXXXXXXXX 부분만 실제 측정 ID로 바꾸면 클릭이 자동으로 집계돼요.
+       지금은 측정 ID를 넣지 않았고, 버튼마다 data-product-id / data-category 만 심어 두었습니다.
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+       ============================================================ -->
+
+  <script src="products.js"></script>
+  <script>
+    (function () {
+      "use strict";
+
+      /* ---------- 카테고리 정의 (탭 id 와 같은 값을 씁니다) ---------- */
+      var CATEGORIES = {
+        all:    { label: "전체" },
+        pick:   { label: "오늘의 픽" },
+        outer:  { label: "데일리룩 · 아우터" },
+        acc:    { label: "가방 · 신발 · 소품" },
+        beauty: { label: "뷰티 · 홈 · 리빙" },
+        travel: { label: "여행 · 투어 특가" }
+      };
+
+      var DEFAULT_DISCLOSURE = "이 페이지는 네이버 쇼핑·여행 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.";
+
+      var PRODUCTS = Array.isArray(window.MOODPICK_PRODUCTS) ? window.MOODPICK_PRODUCTS : [];
+      var COMING_SOON = Array.isArray(window.MOODPICK_COMING_SOON) ? window.MOODPICK_COMING_SOON : [];
+
+      var grid = document.getElementById("product-grid");
+      var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+      var searchInput = document.getElementById("search-input");
+      var listTitle = document.getElementById("list-title");
+      var listCount = document.getElementById("list-count");
+
+      var state = { cat: "all", query: "" };
+
+      /* ---------- 작은 도우미 ---------- */
+      function esc(value) {
+        return String(value == null ? "" : value)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+      function won(n) {
+        return Number(n).toLocaleString("ko-KR") + "원";
+      }
+      function catLabel(id) {
+        return CATEGORIES[id] ? CATEGORIES[id].label : id;
+      }
+
+      /* ---------- 썸네일 일러스트 (외부 이미지 없이 SVG 로 직접 그립니다) ----------
+         새 종류를 추가하려면 여기에 함수를 하나 더 넣고 products.js 의 thumb 에 그 이름을 적으세요. */
+      var uidSeed = 0;
+      function nextUid() {
+        uidSeed += 1;
+        return "mp" + uidSeed;
+      }
+
+      var THUMBS = {
+        /* 겨울 눈마을 — 여행 · 투어 상품용 */
+        "winter-village": function (uid) {
+          var flakes = [
+            [36, 34, 2.2], [72, 78, 1.6], [104, 26, 2.6], [140, 58, 1.5], [176, 92, 1.8],
+            [214, 30, 2.1], [258, 62, 1.4], [300, 24, 1.8], [348, 48, 2.3], [376, 96, 1.6],
+            [28, 128, 1.5], [64, 164, 1.9], [110, 132, 1.4], [154, 150, 1.5], [236, 130, 1.7],
+            [282, 104, 1.4], [336, 136, 1.8], [382, 162, 1.4], [30, 214, 1.6], [74, 236, 1.3],
+            [126, 206, 1.4], [268, 206, 1.5], [318, 224, 1.4], [368, 236, 1.8], [196, 168, 1.3],
+            [238, 72, 1.2], [326, 86, 1.2]
+          ].map(function (f) {
+            return '<circle cx="' + f[0] + '" cy="' + f[1] + '" r="' + f[2] + '" fill="#FFFDF8" opacity="0.85"/>';
+          }).join("");
+
+          var houses = [
+            { x: 100, y: 252, s: 0.86 },
+            { x: 198, y: 238, s: 1.08 },
+            { x: 296, y: 254, s: 0.84 }
+          ].map(function (h) {
+            return '<g transform="translate(' + h.x + ' ' + h.y + ') scale(' + h.s + ')">' +
+              '<ellipse cx="0" cy="4" rx="74" ry="14" fill="#E7D8C3" opacity="0.85"/>' +
+              '<path d="M-46 0 L0 -66 L46 0 Z" fill="#6B5140"/>' +
+              '<path d="M-34 0 L0 -48 L34 0 Z" fill="#7C604B"/>' +
+              '<circle cx="0" cy="-26" r="20" fill="#F4C57F" opacity="0.22"/>' +
+              '<rect x="-9" y="-34" width="18" height="15" rx="2" fill="#F4C57F"/>' +
+              '<path d="M0 -34 V-19 M-9 -26.5 H9" stroke="#6B5140" stroke-width="1.4"/>' +
+              '<rect x="-6" y="-12" width="12" height="12" rx="1.5" fill="#4E3A2C"/>' +
+              '<path d="M-58 2 L0 -78 L58 2" fill="none" stroke="#5E4636" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/>' +
+              '<path d="M-58 2 L0 -78 L58 2" fill="none" stroke="#FFF9F0" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>' +
+              '<path d="M-32 -42 l11 -7 M-14 -56 l8 -5 M20 -44 l11 -7" fill="none" stroke="#E4D5C0" stroke-width="1.6" stroke-linecap="round"/>' +
+            '</g>';
+          }).join("");
+
+          var trees = [
+            { x: 46, y: 262, s: 0.72 },
+            { x: 152, y: 266, s: 0.6 },
+            { x: 250, y: 264, s: 0.62 },
+            { x: 352, y: 266, s: 0.74 }
+          ].map(function (t) {
+            return '<g transform="translate(' + t.x + ' ' + t.y + ') scale(' + t.s + ')">' +
+              '<rect x="-2.5" y="-8" width="5" height="8" fill="#6E5442"/>' +
+              '<path d="M0 -48 L15 -18 H-15 Z" fill="#8B7A66"/>' +
+              '<path d="M0 -48 L8 -33 H-8 Z" fill="#FFF9F0"/>' +
+              '<path d="M0 -30 L19 2 H-19 Z" fill="#7F6F5C"/>' +
+              '<path d="M0 -30 L10 -14 H-10 Z" fill="#FFF9F0" opacity="0.95"/>' +
+            '</g>';
+          }).join("");
+
+          return '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="눈 내리는 겨울 마을 — 아기자기한 지붕이 모인 풍경 일러스트">' +
+            '<defs>' +
+              '<linearGradient id="' + uid + '-sky" x1="0" y1="0" x2="0" y2="1">' +
+                '<stop offset="0" stop-color="#E9D7C2"/><stop offset="0.55" stop-color="#F3E4D2"/><stop offset="1" stop-color="#FAF1E4"/>' +
+              '</linearGradient>' +
+              '<linearGradient id="' + uid + '-field" x1="0" y1="0" x2="0" y2="1">' +
+                '<stop offset="0" stop-color="#F7EDDF"/><stop offset="1" stop-color="#FFFBF5"/>' +
+              '</linearGradient>' +
+            '</defs>' +
+            '<rect width="400" height="300" fill="url(#' + uid + '-sky)"/>' +
+            '<circle cx="292" cy="84" r="58" fill="#F6D7AE" opacity="0.32"/>' +
+            '<circle cx="292" cy="84" r="33" fill="#F3CF9E" opacity="0.92"/>' +
+            '<path d="M0 190 L62 132 L112 168 L176 112 L240 172 L308 128 L400 188 V300 H0 Z" fill="#D9C6AE"/>' +
+            '<path d="M176 112 L196 132 L185 128 L176 138 L166 127 L156 132 Z" fill="#FFF9F0" opacity="0.9"/>' +
+            '<path d="M62 132 L77 147 L69 144 L62 151 L55 143 L48 147 Z" fill="#FFF9F0" opacity="0.85"/>' +
+            '<path d="M308 128 L322 142 L314 140 L308 146 L301 139 L294 142 Z" fill="#FFF9F0" opacity="0.85"/>' +
+            '<path d="M0 222 Q 90 202 190 218 T 400 214 V300 H0 Z" fill="#F3E7D6"/>' +
+            '<path d="M0 254 Q 110 236 230 252 T 400 246 V300 H0 Z" fill="url(#' + uid + '-field)"/>' +
+            houses + trees +
+            '<path d="M0 288 Q 120 278 240 288 T 400 284 V300 H0 Z" fill="#FBF3E6"/>' +
+            flakes +
+          '</svg>';
+        },
+
+        /* 코트 + 옷걸이 — 데일리룩 · 아우터용 */
+        "coat": function (uid) {
+          return '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="옷걸이에 걸린 카멜색 코트 일러스트">' +
+            '<defs>' +
+              '<linearGradient id="' + uid + '-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2EADF"/><stop offset="1" stop-color="#E8DCCB"/></linearGradient>' +
+            '</defs>' +
+            '<rect width="400" height="300" fill="url(#' + uid + '-bg)"/>' +
+            '<circle cx="200" cy="158" r="112" fill="#E3D4C0" opacity="0.65"/>' +
+            '<circle cx="200" cy="158" r="84" fill="#EFE4D4" opacity="0.75"/>' +
+            '<circle cx="200" cy="44" r="8" fill="none" stroke="#8B6F56" stroke-width="5"/>' +
+            '<path d="M200 52 V62" stroke="#8B6F56" stroke-width="5" stroke-linecap="round"/>' +
+            '<path d="M200 62 L146 90 H254 Z" fill="none" stroke="#8B6F56" stroke-width="5" stroke-linejoin="round"/>' +
+            '<path d="M172 90 L128 214 L152 222 L184 120 Z" fill="#BC8F63"/>' +
+            '<path d="M228 90 L272 214 L248 222 L216 120 Z" fill="#BC8F63"/>' +
+            '<path d="M131 202 L155 211" stroke="#8B6F56" stroke-width="4" stroke-linecap="round"/>' +
+            '<path d="M269 202 L245 211" stroke="#8B6F56" stroke-width="4" stroke-linecap="round"/>' +
+            '<path d="M168 90 Q200 80 232 90 L246 240 Q200 252 154 240 Z" fill="#C89B6E"/>' +
+            '<path d="M200 110 V246" stroke="#A87C52" stroke-width="2.5" stroke-linecap="round"/>' +
+            '<path d="M158 182 H242" stroke="#8B6F56" stroke-width="13"/>' +
+            '<rect x="191" y="175" width="18" height="27" rx="4" fill="none" stroke="#6E5442" stroke-width="3.5"/>' +
+            '<path d="M166 214 H186 M214 214 H234" stroke="#A87C52" stroke-width="3.5" stroke-linecap="round"/>' +
+            '<path d="M200 110 L180 86 L196 84 Z" fill="#F4E9D8"/>' +
+            '<path d="M200 110 L220 86 L204 84 Z" fill="#F4E9D8"/>' +
+            '<circle cx="190" cy="146" r="3.4" fill="#6E5442"/>' +
+            '<circle cx="210" cy="146" r="3.4" fill="#6E5442"/>' +
+            '<circle cx="190" cy="160" r="3.4" fill="#6E5442"/>' +
+            '<circle cx="210" cy="160" r="3.4" fill="#6E5442"/>' +
+            '<circle cx="316" cy="86" r="4" fill="#D9BE9E" opacity="0.8"/>' +
+            '<circle cx="86" cy="120" r="3" fill="#D9BE9E" opacity="0.8"/>' +
+            '<circle cx="88" cy="196" r="5" fill="#E7D7C2" opacity="0.9"/>' +
+            '<circle cx="318" cy="182" r="3.4" fill="#E7D7C2" opacity="0.9"/>' +
+          '</svg>';
+        },
+
+        /* 토트백 — 가방 · 신발 · 소품용 */
+        "bag": function (uid) {
+          return '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="손잡이가 달린 카멜색 토트백 일러스트">' +
+            '<defs>' +
+              '<linearGradient id="' + uid + '-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2EADF"/><stop offset="1" stop-color="#E8DCCB"/></linearGradient>' +
+            '</defs>' +
+            '<rect width="400" height="300" fill="url(#' + uid + '-bg)"/>' +
+            '<circle cx="200" cy="160" r="112" fill="#E3D4C0" opacity="0.65"/>' +
+            '<ellipse cx="200" cy="252" rx="92" ry="14" fill="#DCCCB6" opacity="0.5"/>' +
+            '<path d="M164 118 C164 62 236 62 236 118" fill="none" stroke="#7C5B41" stroke-width="9" stroke-linecap="round"/>' +
+            '<path d="M142 118 H258 L272 236 Q200 250 128 236 Z" fill="#B98A5E"/>' +
+            '<path d="M142 118 H258 L260 134 Q200 143 140 134 Z" fill="#8B6F56"/>' +
+            '<path d="M158 140 L146 232 M242 140 L254 232" stroke="#A3764C" stroke-width="2" opacity="0.6"/>' +
+            '<rect x="176" y="164" width="48" height="44" rx="8" fill="#F4E9D8"/>' +
+            '<path d="M188 178 H212 M188 188 H212" stroke="#C9B49A" stroke-width="3" stroke-linecap="round"/>' +
+            '<path d="M150 224 Q200 236 250 224" fill="none" stroke="#8B6F56" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>' +
+            '<g transform="translate(230 150) rotate(12)">' +
+              '<rect x="0" y="0" width="26" height="32" rx="5" fill="#F4E9D8"/>' +
+              '<circle cx="13" cy="8" r="2.6" fill="#B98A5E"/>' +
+              '<path d="M6 18 H20 M6 24 H20" stroke="#C9B49A" stroke-width="2.5" stroke-linecap="round"/>' +
+            '</g>' +
+          '</svg>';
+        },
+
+        /* 캔들 + 디퓨저 — 뷰티 · 홈 · 리빙용 */
+        "candle": function (uid) {
+          return '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="은은한 불빛의 캔들와 리드 디퓨저 일러스트">' +
+            '<defs>' +
+              '<linearGradient id="' + uid + '-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2EADF"/><stop offset="1" stop-color="#E8DCCB"/></linearGradient>' +
+            '</defs>' +
+            '<rect width="400" height="300" fill="url(#' + uid + '-bg)"/>' +
+            '<circle cx="200" cy="160" r="112" fill="#E3D4C0" opacity="0.65"/>' +
+            '<ellipse cx="196" cy="256" rx="116" ry="12" fill="#DCCCB6" opacity="0.5"/>' +
+            '<circle cx="178" cy="126" r="48" fill="#F5CF96" opacity="0.32"/>' +
+            '<path d="M266 158 L250 96 M270 158 L276 92 M264 158 L232 104" stroke="#8B6F56" stroke-width="3" stroke-linecap="round"/>' +
+            '<rect x="252" y="178" width="34" height="66" rx="9" fill="#C9A989"/>' +
+            '<rect x="262" y="154" width="14" height="26" rx="3" fill="#8B6F56"/>' +
+            '<ellipse cx="178" cy="246" rx="52" ry="8" fill="#D9C6AE"/>' +
+            '<path d="M178 112 C 186 124 186 132 178 138 C 170 132 170 124 178 112 Z" fill="#E9B167"/>' +
+            '<path d="M178 122 C 182 128 182 132 178 136 C 174 132 174 128 178 122 Z" fill="#FFF3DC"/>' +
+            '<path d="M178 138 V146" stroke="#6E5442" stroke-width="2.5" stroke-linecap="round"/>' +
+            '<rect x="146" y="146" width="64" height="98" rx="12" fill="#F4E8D6" stroke="#E0D0B8" stroke-width="2"/>' +
+            '<rect x="146" y="146" width="64" height="16" rx="8" fill="#E8D8C2"/>' +
+            '<rect x="158" y="180" width="40" height="44" rx="5" fill="#FFFCF6"/>' +
+            '<text x="178" y="207" text-anchor="middle" font-family="Georgia, \'Times New Roman\', serif" font-style="italic" font-size="16" fill="#8B6F56">mood</text>' +
+          '</svg>';
+        }
+      };
+
+      function thumbHTML(key) {
+        var fn = THUMBS[key] || THUMBS["winter-village"];
+        return fn(nextUid());
+      }
+
+      var STAR_SVG = '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M10 1.6l2.5 5.2 5.7.8-4.1 4 1 5.7L10 14.6l-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/></svg>';
+
+      /* ---------- 카드 만들기 ---------- */
+      function productCard(p) {
+        var cats = Array.isArray(p.categories) ? p.categories : [];
+        var catsAttr = cats.join(" ");
+        var mainCats = cats.filter(function (c) { return c !== "pick"; });
+        var catText = (mainCats.length ? mainCats : cats).map(catLabel).join(" · ");
+        var isPick = cats.indexOf("pick") !== -1;
+        var badge = p.badge || (isPick ? "오늘의 픽" : catText);
+
+        var ratingHTML = "";
+        if (p.rating != null) {
+          var ratingTail = p.reviewNote
+            ? esc(p.reviewNote)
+            : (p.reviewCount != null ? '리뷰 ' + esc(Number(p.reviewCount).toLocaleString("ko-KR")) + '개' : "");
+          var ratingLabel = "평점 " + esc(p.rating) + (ratingTail ? ", " + ratingTail : "");
+          ratingHTML = '<span class="card-rating" aria-label="' + ratingLabel + '">' +
+            STAR_SVG + ' ' + esc(Number(p.rating).toFixed(2)) +
+            (ratingTail ? ' <span class="dot">·</span> ' + ratingTail : "") +
+          '</span>';
+        }
+
+        var hasPrice = p.price != null && p.price !== "" && !isNaN(Number(p.price));
+        var discountHTML = (hasPrice && p.discountRate) ? '<span class="card-discount">' + esc(p.discountRate) + '%</span>' : "";
+        var wasHTML = (hasPrice && p.originalPrice && Number(p.originalPrice) > Number(p.price))
+          ? '<span class="price-was">' + esc(won(p.originalPrice)) + '</span>' : "";
+        var priceHTML = hasPrice
+          ? discountHTML + '<span class="price-now">' + esc(won(p.price)) + '</span>' + wasHTML
+          : '<span class="price-tbd">가격·옵션 링크에서 확인</span>';
+        var subtitleHTML = p.subtitle ? '<p class="card-sub">' + esc(p.subtitle) + '</p>' : "";
+        var tagsHTML = (p.tags || []).map(function (t) {
+          return '<span class="tag">#' + esc(t) + '</span>';
+        }).join("");
+        var noteHTML = p.note ? '<p class="card-note">' + esc(p.note) + '</p>' : "";
+        var disclosureHTML = '<p class="card-disclosure">' + esc(p.disclosure || DEFAULT_DISCLOSURE) + '</p>';
+
+        return '<article class="card" data-product-id="' + esc(p.id) + '" data-category="' + esc(catsAttr) + '">' +
+            '<div class="card-media">' +
+              thumbHTML(p.thumb) +
+              '<span class="card-badge' + (isPick ? ' is-pick' : '') + '">' + esc(badge) + '</span>' +
+            '</div>' +
+            '<div class="card-body">' +
+              '<div class="card-topline">' +
+                '<span class="card-cat">' + esc(catText) + '</span>' +
+                ratingHTML +
+              '</div>' +
+              '<h3 class="card-title">' + esc(p.title) + '</h3>' +
+              subtitleHTML +
+              (tagsHTML ? '<div class="card-tags">' + tagsHTML + '</div>' : '') +
+              '<div class="card-price">' + priceHTML +
+              '</div>' +
+              /* ▼ 상품 버튼 — GA4 클릭 추적용 data-product-id / data-category 가 심겨 있습니다 */
+              '<a class="card-cta product-link" href="' + esc(p.link) + '" target="_blank" rel="noopener noreferrer sponsored"' +
+                ' data-product-id="' + esc(p.id) + '" data-category="' + esc(catsAttr) + '"' +
+                ' aria-label="' + esc(p.title) + ' — 상품 보기 · 주문하기 (새 창)">' +
+                '<span>상품 보기 · 주문하기</span><span class="arrow" aria-hidden="true">↗</span>' +
+              '</a>' +
+              noteHTML +
+              disclosureHTML +
+            '</div>' +
+          '</article>';
+      }
+
+      function upcomingCard(c) {
+        var tagsHTML = (c.tags || []).map(function (t) {
+          return '<span class="tag">#' + esc(t) + '</span>';
+        }).join("");
+        return '<article class="card is-upcoming" data-product-id="' + esc("coming-soon-" + c.category) + '" data-category="' + esc(c.category) + '">' +
+            '<div class="card-media">' +
+              thumbHTML(c.thumb) +
+              '<span class="card-badge">준비 중</span>' +
+            '</div>' +
+            '<div class="card-body">' +
+              '<div class="card-topline"><span class="card-cat">COMING SOON</span></div>' +
+              '<h3 class="card-title">' + esc(c.label) + '</h3>' +
+              '<p class="upcoming-text">아직 등록된 상품이 없어요.</p>' +
+              (tagsHTML ? '<div class="card-tags">' + tagsHTML + '</div>' : '') +
+              '<div class="upcoming-chip"><span aria-hidden="true">🧡</span> ' + esc(c.message || "링크 주시면 바로 추가돼요") + '</div>' +
+            '</div>' +
+          '</article>';
+      }
+
+      var EMPTY_HTML = '<div class="empty" role="status">' +
+          '<p>조건에 맞는 상품이 없어요.</p>' +
+          '<button type="button" id="reset-filter">전체 상품 보기</button>' +
+        '</div>';
+
+      /* ---------- 화면 그리기 ---------- */
+      function render() {
+        var q = state.query.trim();
+        var cat = state.cat;
+
+        /* 검색어를 입력하면 카테고리와 상관없이 전체에서 찾아요 (탭을 누르면 검색어는 지워집니다) */
+        var searchMode = q !== "";
+
+        var shownProducts = PRODUCTS.filter(function (p) {
+          var inCat = searchMode || cat === "all" || (p.categories || []).indexOf(cat) !== -1;
+          if (!inCat) return false;
+          if (!q) return true;
+          var hay = [p.title, p.subtitle, p.badge, p.note]
+            .concat(p.tags || [])
+            .concat((p.categories || []).map(catLabel))
+            .join(" ");
+          return hay.toLowerCase().indexOf(q.toLowerCase()) !== -1;
+        });
+
+        var shownUpcoming = COMING_SOON.filter(function (c) {
+          if (!searchMode && cat !== "all" && c.category !== cat) return false;
+          if (!q) return true;
+          var hay = [c.label, c.message, "준비 중"].concat(c.tags || []).join(" ");
+          return hay.toLowerCase().indexOf(q.toLowerCase()) !== -1;
+        });
+
+        var html = shownProducts.map(productCard).join("") + shownUpcoming.map(upcomingCard).join("");
+        grid.innerHTML = html || EMPTY_HTML;
+
+        listTitle.textContent = q
+          ? '"' + q + '" 검색 결과'
+          : (cat === "all" ? "전체 아이템" : catLabel(cat));
+
+        var countParts = [];
+        if (shownProducts.length) countParts.push("등록 상품 " + shownProducts.length + "개");
+        if (shownUpcoming.length && !q) countParts.push("준비 중 " + shownUpcoming.length + "개");
+        listCount.textContent = countParts.join(" · ");
+
+        tabs.forEach(function (t) {
+          var on = t.dataset.category === cat;
+          t.classList.toggle("is-active", on);
+          t.setAttribute("aria-selected", on ? "true" : "false");
+          t.tabIndex = on ? 0 : -1;
+        });
+
+        /* 탭 패널의 aria-labelledby 도 현재 탭으로 맞춰 줍니다 */
+        var activeTab = tabs.filter(function (t) { return t.dataset.category === cat; })[0];
+        if (activeTab) grid.setAttribute("aria-labelledby", activeTab.id);
+      }
+
+      /* ---------- 카테고리 · 주소 해시(#travel 등) 연결 ---------- */
+      function selectCategory(cat, updateHash, clearSearch) {
+        if (!CATEGORIES[cat]) cat = "all";
+        if (clearSearch) { searchInput.value = ""; state.query = ""; }
+        state.cat = cat;
+        if (updateHash) {
+          var current = decodeURIComponent(location.hash.replace(/^#/, ""));
+          if (current !== cat) location.hash = cat;
+        }
+        render();
+      }
+
+      tabs.forEach(function (t) {
+        t.addEventListener("click", function () {
+          selectCategory(t.dataset.category, true, true);
+        });
+        t.addEventListener("keydown", function (e) {
+          if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+          e.preventDefault();
+          var i = tabs.indexOf(t);
+          var next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+          next.focus();
+          selectCategory(next.dataset.category, true, true);
+        });
+      });
+
+      window.addEventListener("hashchange", function () {
+        var cat = decodeURIComponent(location.hash.replace(/^#/, ""));
+        state.cat = CATEGORIES[cat] ? cat : "all";
+        render();
+      });
+
+      searchInput.addEventListener("input", function () {
+        state.query = searchInput.value;
+        render();
+      });
+
+      grid.addEventListener("click", function (e) {
+        var btn = e.target && e.target.closest ? e.target.closest("#reset-filter") : null;
+        if (!btn) return;
+        selectCategory("all", true, true);
+      });
+
+      /* ---------- GA4 클릭 추적 훅 ----------
+         index.html 위쪽 주석의 GA4 스크립트를 살리면(= window.gtag 이 생기면)
+         상품 버튼을 누를 때마다 "product_click" 이벤트가
+         product_id / product_category 와 함께 자동으로 전송됩니다. */
+      document.addEventListener("click", function (e) {
+        var link = e.target && e.target.closest ? e.target.closest("a.product-link") : null;
+        if (!link) return;
+        var payload = {
+          product_id: link.getAttribute("data-product-id") || "",
+          product_category: link.getAttribute("data-category") || ""
+        };
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "product_click", payload);
+        } else if (Array.isArray(window.dataLayer)) {
+          window.dataLayer.push({
+            event: "product_click",
+            product_id: payload.product_id,
+            product_category: payload.product_category
+          });
+        }
+      });
+
+      /* ---------- 시작 ---------- */
+      var initial = decodeURIComponent(location.hash.replace(/^#/, ""));
+      if (CATEGORIES[initial]) state.cat = initial;
+      render();
+    })();
+  </script>
+</body>
+</html>
