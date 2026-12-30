@@ -76,7 +76,7 @@ window.MOODPICK_PRODUCTS = [
     link: "https://naver.me/GbyZVL54",
     tags: ["퍼머플러", "롱목도리", "밍크목도리", "퍼플페럿", "겨울코디", "해외직배송", "글로벌컨슈머"],
     disclosure: "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
-    note: "※ AI 연출 이미지 · 해외직배송(구매대행/중국산) · 단순변심 반품비 편도 20,000원(최초 무료배송 시 왕복 40,000원)"
+    note: "※ AI 연출 이미지"
   },
   {
     id: "brandcell-jeongdongjin-sunrise-003",
