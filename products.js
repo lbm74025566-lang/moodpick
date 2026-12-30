@@ -44,6 +44,41 @@
 
 window.MOODPICK_PRODUCTS = [
   {
+    id: "infobell-maison-muffler-006",
+    categories: ["acc", "pick"],
+    badge: "오늘의 픽",
+    title: "인포벨홈쇼핑 · 메종 루벨리에 인조 퍼 머플러 밍크터치 목도리 1+1세트",
+    subtitle: "1+1세트 단일 옵션 · 무료배송 (평균 2일 이내 도착)",
+    price: 29900,
+    rating: 4.36,
+    reviewCount: 11,
+    reviewNote: "최근 6개월 4.5 · 리뷰 11건",
+    image: "images/muffler-maison-1plus1.png",
+    imageAlt: "다크 브라운과 토프 베이지 2색 인조 퍼 머플러 연출 이미지",
+    link: "https://naver.me/FG3D9td4",
+    tags: ["퍼머플러", "밍크터치", "목도리", "1+1세트", "겨울소품", "메종루벨리에", "인포벨홈쇼핑"],
+    disclosure: "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+    note: "※ AI 연출 이미지 · 1+1세트 단일 옵션(상세상 실버브라운·블랙브라운 연출) · 무료배송"
+  },
+  {
+    id: "globalconsumer-inger-muffler-007",
+    categories: ["acc", "pick"],
+    badge: "오늘의 픽",
+    title: "글로벌컨슈머 · 인저 퍼 머플러 부드러운 털 목도리 긴 밍크목도리 내추럴 퍼플 페럿",
+    subtitle: "내추럴 퍼플 페럿 단일 옵션 · 무료배송 · 해외직배송(구매대행)",
+    price: 46400,
+    originalPrice: 77300,
+    discountRate: 39,
+    reviewCount: 0,
+    reviewNote: "리뷰 등록 전 신상품",
+    image: "images/muffler-inger-purple.png",
+    imageAlt: "케이블 니트 위에 놓인 내추럴 퍼플 톤 인조 퍼 머플러 연출 이미지",
+    link: "https://naver.me/GbyZVL54",
+    tags: ["퍼머플러", "롱목도리", "밍크목도리", "퍼플페럿", "겨울코디", "해외직배송", "글로벌컨슈머"],
+    disclosure: "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+    note: "※ AI 연출 이미지 · 해외직배송(구매대행/중국산) · 단순변심 반품비 편도 20,000원(최초 무료배송 시 왕복 40,000원)"
+  },
+  {
     id: "brandcell-jeongdongjin-sunrise-003",
     categories: ["travel", "pick"],
     badge: "오늘의 픽",
@@ -169,13 +204,6 @@ window.MOODPICK_PRODUCTS = [
    - 링크를 다 채운 카테고리는 아래 목록에서 그 줄을 지워 주세요.
    -------------------------------------------------------------------------- */
 window.MOODPICK_COMING_SOON = [
-  {
-    category: "acc",
-    label: "가방 · 신발 · 소품",
-    thumb: "bag",
-    message: "링크 주시면 바로 추가돼요",
-    tags: ["가방", "신발", "소품", "잡화"]
-  },
   {
     category: "beauty",
     label: "뷰티 · 홈 · 리빙",
