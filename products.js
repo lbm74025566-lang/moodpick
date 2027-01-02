@@ -44,6 +44,25 @@
 
 window.MOODPICK_PRODUCTS = [
   {
+    id: "samsung-bespoke-ai-fridge-009",
+    categories: ["beauty", "pick"],
+    badge: "오늘의 픽",
+    title: "삼성공식파트너 문성전자 · 삼성 비스포크 AI 냉장고 4도어 1등급 에센셜 화이트(RM70F90M1ZD)",
+    subtitle: "902L 대용량 상냉장·하냉동 4도어 · 에너지 소비효율 1등급 · 무료배송 · 네이버 희망일배송",
+    price: 2375000,
+    originalPrice: 2840000,
+    discountRate: 16,
+    rating: 4.9,
+    reviewCount: 11243,
+    reviewNote: "최근 6개월 4.88 · 리뷰 11,243건",
+    image: "images/samsung-bespoke-fridge.png",
+    imageAlt: "자연광이 드는 베이지 주방에 배치된 화이트 4도어 냉장고 연출 이미지",
+    link: "https://naver.me/x52fSzP9",
+    tags: ["삼성냉장고", "비스포크AI냉장고", "4도어냉장고", "1등급냉장고", "RM70F90M1ZD", "에센셜화이트", "홈리빙", "주방가전"],
+    disclosure: "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+    note: "※ AI 연출 이미지 · 무료배송 · 네이버 희망일배송 · 가격과 옵션은 버튼에서 확인해 주세요."
+  },
+  {
     id: "samsung-bespoke-ai-steam-ultra-008",
     categories: ["beauty", "pick"],
     badge: "오늘의 픽",
