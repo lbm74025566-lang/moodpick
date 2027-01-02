@@ -44,6 +44,25 @@
 
 window.MOODPICK_PRODUCTS = [
   {
+    id: "samsung-bespoke-ai-steam-ultra-008",
+    categories: ["beauty", "pick"],
+    badge: "오늘의 픽",
+    title: "삼성공식파트너 우주 · 삼성 2026 신제품 비스포크 AI 스팀 울트라 올인원 로봇청소기 자동 물걸레 물 청소기",
+    subtitle: "2026년형 흡입+물걸레 올인원 · 무료배송 · 네이버 희망일배송",
+    price: 1740000,
+    originalPrice: 1980000,
+    discountRate: 12,
+    rating: 4.85,
+    reviewCount: 7361,
+    reviewNote: "최근 6개월 4.85 · 리뷰 7,361건",
+    image: "images/samsung-bespoke-robotvac.png",
+    imageAlt: "자연광이 드는 거실에 놓인 화이트 올인원 로봇청소기와 스테이션 연출 이미지",
+    link: "https://naver.me/F8lfxCV5",
+    tags: ["로봇청소기", "물걸레로봇청소기", "올인원로봇청소기", "삼성비스포크", "비스포크AI스팀", "스팀울트라", "홈리빙", "가전", "삼성공식파트너우주"],
+    disclosure: "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+    note: "※ AI 연출 이미지 · 무료배송 · 네이버 희망일배송 · 가격과 옵션은 버튼에서 확인해 주세요."
+  },
+  {
     id: "infobell-maison-muffler-006",
     categories: ["acc", "pick"],
     badge: "오늘의 픽",
@@ -203,12 +222,4 @@ window.MOODPICK_PRODUCTS = [
    - 상품이 등록된 카테고리(ex. outer)는 이 목록에서 빠져 있어요.
    - 링크를 다 채운 카테고리는 아래 목록에서 그 줄을 지워 주세요.
    -------------------------------------------------------------------------- */
-window.MOODPICK_COMING_SOON = [
-  {
-    category: "beauty",
-    label: "뷰티 · 홈 · 리빙",
-    thumb: "candle",
-    message: "링크 주시면 바로 추가돼요",
-    tags: ["뷰티", "홈", "리빙", "캔들", "디퓨저"]
-  }
-];
+window.MOODPICK_COMING_SOON = [];
